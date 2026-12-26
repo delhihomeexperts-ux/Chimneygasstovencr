@@ -1,0 +1,3 @@
+import "./globals.css";
+export const metadata={metadataBase:new URL("https://chimneyserviceghaziabad.in"),title:{default:"Customer Support Care | Chimney & Gas Stove Service",template:"%s | Customer Support Care"},description:"Independent kitchen chimney, gas stove and hob repair, cleaning and maintenance service in selected areas of Delhi, Noida and Ghaziabad.",robots:{index:true,follow:true}};
+export default function RootLayout({children}){return <html lang="en"><body>{children}</body></html>}
