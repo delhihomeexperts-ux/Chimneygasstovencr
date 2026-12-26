@@ -1,0 +1,1 @@
+import {pages} from "./data"; export default function sitemap(){const base="https://chimneyserviceghaziabad.in";return[{url:base,lastModified:new Date(),changeFrequency:"weekly",priority:1},...pages.map(p=>({url:`${base}/${p.slug}/`,lastModified:new Date(),changeFrequency:"monthly",priority:.6}))];}
